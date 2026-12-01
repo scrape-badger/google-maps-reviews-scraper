@@ -1,0 +1,70 @@
+{
+  "place": {
+    "title": "The Metropolitan Museum of Art",
+    "place_id": "ChIJb8Jg9pZYwokR-qHGtvSkLzs",
+    "data_id": "0x89c25896f660c26f:0x3b2fa4f4b6c6a1fa",
+    "data_cid": "4264808743088595450",
+    "rank": null,
+    "rating": 4.8,
+    "reviews_count": 95794,
+    "price_level": null,
+    "type": "Art museum",
+    "types": [
+      "Art museum",
+      "Arts organization",
+      "Museum",
+      "Non-profit organization",
+      "Tourist attraction"
+    ],
+    "type_ids": [],
+    "extensions": [
+      {
+        "accessibility": [
+          "Assisted listening devices",
+          "Assistive hearing loop",
+          "Wheelchair accessible entrance",
+          "Wheelchair accessible parking lot",
+          "Wheelchair accessible restroom",
+          "Wheelchair accessible seating",
+          "Wheelchair rental"
+        ]
+      }
+    ],
+    "address": "The Metropolitan Museum of Art, 1000 5th Ave, New York, NY 10028",
+    "phone": "(212) 535-7710",
+    "website": "metmuseum.org",
+    "gps_coordinates": {
+      "lat": 40.7794366,
+      "lng": -73.963244
+    },
+    "open_state": "Open · Closes 5 PM",
+    "hours": "10 AM–5 PM",
+    "operating_hours": {
+      "monday": "10 AM–5 PM",
+      "tuesday": "10 AM–5 PM",
+      "wednesday": "Closed",
+      "thursday": "10 AM–5 PM",
+      "friday": "10 AM–9 PM",
+      "saturday": "10 AM–9 PM",
+      "sunday": "10 AM–5 PM"
+    },
+    "description": "World-class art collection",
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfhOqYA8_GpYpt4wc0-bMEqPGN2JWgUffi9rpfXBNZIMGkPOhhLR9HNKTWSD-SOkyh8wTqHZOAGhQf7U-SVBxpw2qUT2qmpHfi1eJRMXtcjnG3mDfDWX7k-6dHZdDJ80uVK-rqoA=w400-h300-k-no",
+    "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfhOqYA8_GpYpt4wc0-bMEqPGN2JWgUffi9rpfXBNZIMGkPOhhLR9HNKTWSD-SOkyh8wTqHZOAGhQf7U-SVBxpw2qUT2qmpHfi1eJRMXtcjnG3mDfDWX7k-6dHZdDJ80uVK-rqoA=w4032-h3024-k-no",
+    "google_maps_url": "https://maps.google.com/?cid=4264808743088595450",
+    "reviews_link": null,
+    "photos_link": null,
+    "posts_link": null,
+    "service_options": null,
+    "provider_id": "/m/09c7b",
+    "rating_breakdown": {},
+    "order_online_urls": [],
+    "unsupported_extensions": [],
+    "popular_times": null,
+    "photos": [
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLcfhOqYA8_GpYpt4wc0-bMEqPGN2JWgUffi9rpfXBNZIMGkPOhhLR9HNKTWSD-SOkyh8wTqHZOAGhQf7U-SVBxpw2qUT2qmpHfi1eJRMXtcjnG3mDfDWX7k-6dHZdDJ80uVK-rqoA=w800-h600-k-no",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLdg3TwgwcAywJcgEz2OpcIWanzuEHgNyy0ZW2Inpiux6M6GBc2blS3pkmZGO2GsCKbwY6Ftzae4Xfc5e78O4n7G2tOxC1rKj2hH9aHmfQxxIe5om8DKpEZVKzicKvS2liJeyhTRtg=w800-h600-k-no",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLf7oOzNtKpQZfjro8wX1JKPSk4FU7PJmN_ejemsFOe49T6ZHrH3n2hTaD_khzEkkG0mBtjIv-InqdB9EdKxQ8BEryA8WfwPN0KvkAv88q7e_mPlSwb63eX2t7mYsiJeGxaHeHmoy5maozs4=w800-h600-k-no"
+    ]
+  }
+}
