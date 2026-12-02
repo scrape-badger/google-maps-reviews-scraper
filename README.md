@@ -226,7 +226,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/reviews-newest.mjs) · [cURL](examples/curl/reviews-newest.sh) · [Output sample](output-samples/reviews-newest.json) (14 KB)
+[Node.js](examples/nodejs/reviews-newest.mjs) · [cURL](examples/curl/reviews-newest.sh) · [Output sample](output-samples/reviews-newest.json) (13 KB)
 
 ### Get the next page of reviews
 
@@ -302,7 +302,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/reviews-lowest.mjs) · [cURL](examples/curl/reviews-lowest.sh) · [Output sample](output-samples/reviews-lowest.json) (11 KB)
+[Node.js](examples/nodejs/reviews-lowest.mjs) · [cURL](examples/curl/reviews-lowest.sh) · [Output sample](output-samples/reviews-lowest.json) (17 KB)
 
 ## Example output
 
@@ -329,7 +329,7 @@ A real response from `GET /v1/google/maps/reviews`, trimmed to the first items o
       "likes": 1,
       "images": [
         "https://lh3.googleusercontent.com/grass-cs/AABkmLd0xtKxhWV8a5Cr6IIjvS4xhKPQCan9UDCpu9mFzERH1tOzzwrs1CymNkgzlfuZSozsKOoxKJhbAwLe2Shw7hrHhul_7MxlKSrA59V-kxE_sYOOj4QmABHQCGQpmCtcfzbool8BESxjtaKG=k-no",
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLcNYcMmwO2-KFRkKacITCU2FvGN3-3WuwbSqp5nhytnzK8fbTDIemrERUF9aHIaJoqw18Hwughzd7duAQ6TzkALbZUwmp77QklVtewE9uTRso-HZMetki1pNzoG69CR-Z-RdOJtb2aqqPM=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLese1l6yTBIz3-rY3Rd8YrUY6mAIEpleEd2Bi2ogrpRIUsdr7NutdzoNCXbvVi2abFmn7bOyf_tl6mBaCBQcoGVgdRisEs5FTNapslkFKcnSA04_N4QLlRZVqM_4U3KI0M6te6weczZYFA=k-no"
       ],
       "response_from_owner": null
     },
@@ -356,7 +356,7 @@ A real response from `GET /v1/google/maps/reviews`, trimmed to the first items o
   ],
   "pagination": {
     "current": 1,
-    "next": "CjEIARIpCgoAP7_LABfp____EhBJ7muyk4jbC351m7EAAAAAGgn92PECX7-zBb0YACIA",
+    "next": "CjEIARIpCgoAP7_LABfh____EhDYzBqsLtof_IRfBjEAAAAAGgn92PECXvrcCl0YACIA",
     "total_results": null,
     "total_pages": null,
     "page_no": {}
